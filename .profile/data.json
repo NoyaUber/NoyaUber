@@ -1,13 +1,13 @@
 {
- "key": "eeeab7fd",
+ "key": "8c6551ad",
  "stars": 3,
- "contributions": 74,
+ "contributions": 76,
  "repos": 8,
  "followers": 3,
  "languages": [
   [
    "TypeScript",
-   1299845
+   1295490
   ],
   [
    "JavaScript",
@@ -19,7 +19,7 @@
   ],
   [
    "HTML",
-   25879
+   26445
   ],
   [
    "PLpgSQL",
@@ -85,7 +85,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 2,
     "today": false
    },
@@ -107,7 +107,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 3,
     "day": 6,
     "today": true
    },
@@ -120,7 +120,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 5
  },
  "pins": [
@@ -172,12 +172,12 @@
    "topics": []
   },
   {
-   "name": "LoreForge",
-   "url": "https://github.com/NoyaUber/LoreForge",
-   "text": "Gitu malas",
+   "name": "NoyaUber.github.io",
+   "url": "https://github.com/NoyaUber/NoyaUber.github.io",
+   "text": "",
    "fork": false,
    "stars": 0,
-   "language": "TypeScript",
+   "language": "HTML",
    "topics": []
   },
   {
