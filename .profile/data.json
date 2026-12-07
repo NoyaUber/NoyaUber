@@ -1,8 +1,8 @@
 {
- "key": "f329a18c",
+ "key": "9d617a70",
  "stars": 3,
- "contributions": 76,
- "repos": 8,
+ "contributions": 90,
+ "repos": 9,
  "followers": 3,
  "languages": [
   [
@@ -11,23 +11,23 @@
   ],
   [
    "JavaScript",
-   359026
+   413313
+  ],
+  [
+   "Python",
+   70957
   ],
   [
    "CSS",
-   51711
+   54816
   ],
   [
    "HTML",
-   26445
+   31057
   ],
   [
    "PLpgSQL",
    25308
-  ],
-  [
-   "Python",
-   13254
   ]
  ],
  "days": [
@@ -112,7 +112,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 14,
     "day": 7,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 5
  },
  "pins": [
@@ -173,6 +173,15 @@
    "fork": false,
    "stars": 1,
    "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "KnowledgeVault",
+   "url": "https://github.com/NoyaUber/KnowledgeVault",
+   "text": "🧠 RAG-powered knowledge base with FastAPI + ChromaDB - Upload docs, semantic search, and extractive QA",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
    "topics": []
   },
   {
